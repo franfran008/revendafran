@@ -1,0 +1,1 @@
+A diferença entre com e sem index é apenas em sua velocidade, não muito perceptível, porém sem ele leva um tempo de processamento e com é algo mais instantâneo.
